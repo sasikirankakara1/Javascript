@@ -40,11 +40,14 @@ class Human {
         this.email=text
     }
     //getters --> get--> return
+    get showDetails(){
+        console.log("First Name "+this.fname+"Last Name: "+this.lname+" "+"Email: "+this.email)
+    }
   
 }
 class A extends Human{
     A(){
-        
+        super.showDetails
         console.log("Hello A")
     }
 }
